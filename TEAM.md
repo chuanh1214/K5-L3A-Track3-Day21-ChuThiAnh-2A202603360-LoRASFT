@@ -1,27 +1,18 @@
-# LAB 21 · Nhóm
+# LAB 21 · Bài cá nhân
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Họ và tên: Chử Thị Ánh · MSSV: 2A202603360 · Lớp: L3A
+Repo: K5-L3A-Track3-Day21-ChuThiAnh-2A202603360-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Chử Thị Ánh | 2A202603360 | Thực hiện bài cá nhân | Có |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## ChuThiAnh-2A202603360
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4.
+- Đã làm gì: Tôi thực hiện mask audit, huấn luyện LoRA trên Colab T4,
+  đánh giá base và adapter, export GGUF và so sánh trên các task chung.
+  Tôi sử dụng ChatGPT/Codex hỗ trợ hướng dẫn, xử lý lỗi và soạn bản nháp báo cáo.
+- Đóng góp: 100%.

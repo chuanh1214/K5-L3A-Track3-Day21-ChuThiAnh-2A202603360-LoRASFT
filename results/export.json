@@ -1,0 +1,62 @@
+{
+  "files": [
+    {
+      "file": "adapted (HF, trước export · cùng task)",
+      "size_mb": null,
+      "pass_k": 0.95,
+      "pass1": 0.95,
+      "format": null
+    },
+    {
+      "file": "n21-f16.gguf",
+      "size_mb": 1198.2,
+      "pass_k": 1.0,
+      "pass1": 1.0,
+      "format": null
+    },
+    {
+      "file": "n21-Q8_0.gguf",
+      "size_mb": 639.4,
+      "pass_k": 1.0,
+      "pass1": 1.0,
+      "format": null
+    },
+    {
+      "file": "n21-Q4_K_M.gguf",
+      "size_mb": 396.7,
+      "pass_k": 0.75,
+      "pass1": 0.8667,
+      "format": null
+    }
+  ],
+  "template_in_gguf": true,
+  "same_task_ids": true,
+  "task_ids": [
+    "A-0019",
+    "A-0021",
+    "A-0022",
+    "A-0035",
+    "A-0036",
+    "A-0044",
+    "A-0049",
+    "A-0053",
+    "A-0056",
+    "A-0057",
+    "A-0058",
+    "A-0065",
+    "A-0067",
+    "A-0075",
+    "A-0078",
+    "A-0079",
+    "A-0080",
+    "A-0082",
+    "A-0084",
+    "A-0087"
+  ],
+  "n_tasks": 20,
+  "k": 3,
+  "template_kwargs_sent": true,
+  "track": "logix",
+  "bench": null,
+  "note": "Recomputed from saved per_task results on the intersection of task IDs. HF evaluated 20 tasks; GGUF evaluated 30 tasks. Format omitted because the original aggregate covers different task sets."
+}
