@@ -19,8 +19,9 @@ Kiểm tra prefix inference của dòng quyết định trả về True.
 ## 2 · Dữ liệu và huấn luyện
 
 Tôi sử dụng dữ liệu LogiX có sẵn. Pipeline lọc trajectory theo verdict,
-khử trùng và tạo một dòng cho mỗi quyết định. Dữ liệu được kiểm tra
-không rò rỉ dev task IDs vào train.
+khử trùng và tạo một dòng cho mỗi quyết định. Dữ liệu được chia theo
+`task_id`; các dòng thuộc cùng task nằm trong cùng một split.
+Pipeline kiểm tra không có dev task IDs trong tập train.
 
 Config: r=16, α=32, dropout=0,05, target modules=all-linear,
 lr=2e-4, epochs=1, effective batch=8, max_length=1536, seed=21.
@@ -51,12 +52,12 @@ trên tập đã đánh giá. Các run đều được đánh giá live.
 
 ## 4 · Export và đánh giá lại
 
-| Model | pass^3 trên 20 task chung |
-|---|---|
-| Trước export (HF) | 0.95 |
-| n21-f16.gguf | 1.00 |
-| n21-Q8_0.gguf | 1.00 |
-| n21-Q4_K_M.gguf | 0.75 |
+| Model | Dung lượng (MB) | pass^3 trên 20 task chung |
+|---|---|---|
+| Trước export (HF) | — | 0.95 |
+| n21-f16.gguf | 1198.2 | 1.00 |
+| n21-Q8_0.gguf | 639.4 | 1.00 |
+| n21-Q4_K_M.gguf | 396.7 | 0.75 |
 
 GGUF có chat template. Bước 3 đánh giá 20 task, bước 4 đánh giá
 30 task. Script gặp KeyError khi ghép báo cáo do task IDs không khớp.
